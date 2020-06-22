@@ -1,8 +1,8 @@
-                                                       ((*Mathematics*))
+                                                          Mathematics
                                                                
 
 
-/*1). Compute x^y^z mod M.
+/*1).                                                 Compute x^y^z mod M.
     Efficient approach: We know that if a^M - a is divisible by M if M is prime and a is not divisible by M
     if that is so then only we can say a^M == a % M
                                         or a ^ (M - 1) == 1 (mod M)
@@ -22,10 +22,10 @@
     and we know x ^ (a * (M - 1)) = 1 . So x ^ y ^ z == x ^ b
     
     So here x ^ b, b is nothing but = (y ^ z) mod (M - 1) and that we know how to compute using modular exponentiation.
-    and whatever the ans will make it raise to pow a ^ ans % M and that is our final ans.                                                 *///
-    
-    
-    // Code 
+    and whatever the ans will make it raise to pow a ^ ans % M and that is our final ans.                                                 
+*/
+
+//   Code 
     
     const int mod = 1e9 + 7;
     
@@ -46,8 +46,7 @@
      int newPower = pow(y, z, mod - 1);
      int finalAns = pow(x, newPower, mod);
      
-     cout << finalAns;
-     
+     cout << finalAns;   
 
 
 /*                                           Find all the divisor of a number  - BASIC                                                      
